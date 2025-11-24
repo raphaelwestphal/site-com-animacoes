@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&family=Orbitron:wght@400..900&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <title>ThorStore</title>
+</head>
+
+<body>
+    <header>
+
+        <div class="logo">ThorStore</div>
+
+        <nav>
+            <ul>
+                <li>Home</li>
+                <li>Produtos</li>
+                <li>Contato</li>
+            </ul>
+        </nav>
+
+    </header>
+
+    <main class="container">
+
+        <div class="elementos">
+            <div class="circulo"></div>
+            <div class="circulo"></div>
+            <div class="circulo"></div>
+            <div class="circulo"></div>
+        </div>
+
+        <div class="carrossel">
+
+            <div class="item ativo">
+
+                <div class="produtos-img"><img src="img/apple-watch.png" alt="relogio"></div>
+
+                <div class="conteudo">
+
+                    <p class="tag-produto">NOVO LANÇAMENTO</p>
+                    <p class="nome-produto">Apple Watch Series 10</p>
+                    <p class="descricao">
+                        O smartwatch mais avançado do mercado. Monitoramento completo de saúde, GPS integrado, tela
+                        AMOLED de alta resolução e bateria de longa duração. Perfeito para acompanhar seu estilo de vida
+                        ativo.
+                    </p>
+
+                    <button class="btn">Saiba Mais</button>
+                </div>
+
+            </div>
+
+
+            <div class="item">
+
+                <div class="produtos-img"><img src="img/air-pods.png" alt="air-pods"></div>
+
+                <div class="conteudo">
+
+                    <p class="tag-produto">SOM PREMIUM</p>
+                    <p class="nome-produto">Air Pods Max</p>
+                    <p class="descricao">
+                        Experimente o som em sua forma mais pura. <br>
+                        Cancelamento de ruído adaptativo, qualidade de áudio exepcional e design ergonômico para o
+                        máximo conforto.
+                        Sua música nunca soou tão bem.
+                    </p>
+
+                    <button class="btn">Saiba Mais</button>
+                </div>
+
+            </div>
+
+            <div class="item">
+
+                <div class="produtos-img"><img src="img/vision-pro.png" alt="vision-pro"></div>
+
+                <div class="conteudo">
+
+                    <p class="tag-produto">ALTA PERFORMANCE</p>
+                    <p class="nome-produto">Vision Pro</p>
+                    <p class="descricao">
+                        Realidade aumentada imersiva com o Apple Vision Pro:<br>
+                        Inovação ao alcance dos olhos.
+                    </p>
+
+                    <button class="btn">Saiba Mais</button>
+                </div>
+
+            </div>
+
+        </div>
+
+        <div class="flechas">
+
+            <button class="btn-flechas" id="antes">
+
+                <svg xmlns="http://www.w3.org/2000/svg" width="30" height="30" fill="#ffff"
+                    class="bi bi-arrow-left-circle" viewBox="0 0 16 16">
+                    <path fill-rule="evenodd"
+                        d="M1 8a7 7 0 1 0 14 0A7 7 0 0 0 1 8m15 0A8 8 0 1 1 0 8a8 8 0 0 1 16 0m-4.5-.5a.5.5 0 0 1 0 1H5.707l2.147 2.146a.5.5 0 0 1-.708.708l-3-3a.5.5 0 0 1 0-.708l3-3a.5.5 0 1 1 .708.708L5.707 7.5z" />
+                </svg>
+
+            </button>
+
+            <button class="btn-flechas" id="depois">
+
+                <svg xmlns="http://www.w3.org/2000/svg" width="30" height="30" fill="#ffff"
+                    class="bi bi-arrow-right-circle" viewBox="0 0 16 16">
+                    <path fill-rule="evenodd"
+                        d="M1 8a7 7 0 1 0 14 0A7 7 0 0 0 1 8m15 0A8 8 0 1 1 0 8a8 8 0 0 1 16 0M4.5 7.5a.5.5 0 0 0 0 1h5.793l-2.147 2.146a.5.5 0 0 0 .708.708l3-3a.5.5 0 0 0 0-.708l-3-3a.5.5 0 1 0-.708.708L10.293 7.5z" />
+                </svg>
+
+            </button>
+
+        </div>
+
+        <div class="indicadores">
+
+            <div class="numeros">01</div>
+
+            <div class="pontos">
+
+                <div class="ponto ativo"></div>
+                <div class="ponto"></div>
+                <div class="ponto"></div>
+            </div>
+
+        </div>
+
+    </main>
+
+</body>
+
+<script src="scripts.js"></script>
+
+</html>
